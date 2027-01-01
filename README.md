@@ -1,5 +1,4 @@
-<!-- BANNER: add your image to assets/ and uncomment the line below -->
-<!-- ![DIRB-X banner](assets/banner.png) -->
+
 
 # DIRB-X
 
