@@ -26,7 +26,7 @@ A menu-driven web directory enumeration script for **Termux**, made for beginner
 
 ```bash
 pkg update && pkg install git -y
-git clone https://github.com/YOUR_USERNAME/dirb-x.git
+git clone https://github.com/K3plyr/dirb-x.git
 cd dirb-x
 sh setup.sh
 ```
