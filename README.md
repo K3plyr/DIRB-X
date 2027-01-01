@@ -1,4 +1,4 @@
-<img width="90%" height="270" alt="banner" src="https://github.com/K3plyr/DIRB-X/blob/main/Banner.jpg" />
+<img width="100%" height="270" alt="banner" src="https://github.com/K3plyr/DIRB-X/blob/main/Banner.jpg" />
 
 # DIRB-X
 
