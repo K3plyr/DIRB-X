@@ -56,10 +56,9 @@ Finally, type `YES` to confirm you are authorised.
 Use a lab you run yourself, such as [DVWA](https://github.com/digininja/DVWA) or [OWASP Juice Shop](https://github.com/juice-shop/juice-shop).
 
 ## Screenshots
+<img width="1080" height="1493" alt="installer" src="https://github.com/user-attachments/assets/9c7314c7-c50e-428f-a2f4-4058b641ee44" />
+<img width="1080" height="1356" alt="scanner" src="https://github.com/user-attachments/assets/cb9b9a2a-2df2-40ea-b547-f73f5c656138" />
 
-<!-- Add images to assets/ and uncomment -->
-<!-- ![Menu](assets/menu.png) -->
-<!-- ![Scan result](assets/scan.png) -->
 
 ## Project structure
 
